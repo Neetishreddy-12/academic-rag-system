@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "q_001",
+    "question": "What is the minimum attendance required to appear in end-term examinations?",
+    "category": "Attendance",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_002",
+    "question": "How much medical or duty leave condonation is allowed?",
+    "category": "Attendance",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_003",
+    "question": "What is the minimum physical attendance floor after condonation?",
+    "category": "Attendance",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_004",
+    "question": "What happens if a student has below 65% attendance in a course?",
+    "category": "Attendance",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_005",
+    "question": "Within how many days must medical certificates for attendance condonation be submitted?",
+    "category": "Attendance",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_006",
+    "question": "What is the minimum attendance required to appear in end-term examinations? (Variant 2)",
+    "category": "Attendance",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_007",
+    "question": "How much medical or duty leave condonation is allowed? (Variant 2)",
+    "category": "Attendance",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_008",
+    "question": "What is the minimum physical attendance floor after condonation? (Variant 2)",
+    "category": "Attendance",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_009",
+    "question": "What happens if a student has below 65% attendance in a course? (Variant 2)",
+    "category": "Attendance",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_010",
+    "question": "Within how many days must medical certificates for attendance condonation be submitted? (Variant 2)",
+    "category": "Attendance",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_011",
+    "question": "What is the minimum attendance required to appear in end-term examinations? (Variant 3)",
+    "category": "Attendance",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_012",
+    "question": "How much medical or duty leave condonation is allowed? (Variant 3)",
+    "category": "Attendance",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_013",
+    "question": "What is the minimum physical attendance floor after condonation? (Variant 3)",
+    "category": "Attendance",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_014",
+    "question": "What happens if a student has below 65% attendance in a course? (Variant 3)",
+    "category": "Attendance",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_015",
+    "question": "Within how many days must medical certificates for attendance condonation be submitted? (Variant 3)",
+    "category": "Attendance",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_016",
+    "question": "What is the weightage of CA, MTE, and ETE in theory courses?",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_017",
+    "question": "What is the minimum End-Term Examination percentage needed to pass?",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_018",
+    "question": "What is the overall aggregate percentage required to pass a theory course?",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_019",
+    "question": "How many days before the supplementary exam must a student register for reappear?",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_020",
+    "question": "What is the reappear examination fee per course and maximum backlog clearance duration?",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_021",
+    "question": "What is the weightage of CA, MTE, and ETE in theory courses? (Variant 2)",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_022",
+    "question": "What is the minimum End-Term Examination percentage needed to pass? (Variant 2)",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_023",
+    "question": "What is the overall aggregate percentage required to pass a theory course? (Variant 2)",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_024",
+    "question": "How many days before the supplementary exam must a student register for reappear? (Variant 2)",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_025",
+    "question": "What is the reappear examination fee per course and maximum backlog clearance duration? (Variant 2)",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_026",
+    "question": "What is the weightage of CA, MTE, and ETE in theory courses? (Variant 3)",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_027",
+    "question": "What is the minimum End-Term Examination percentage needed to pass? (Variant 3)",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_028",
+    "question": "What is the overall aggregate percentage required to pass a theory course? (Variant 3)",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_029",
+    "question": "How many days before the supplementary exam must a student register for reappear? (Variant 3)",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_030",
+    "question": "What is the reappear examination fee per course and maximum backlog clearance duration? (Variant 3)",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_031",
+    "question": "What is the weightage of CA, MTE, and ETE in theory courses? (Variant 4)",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_032",
+    "question": "What is the minimum End-Term Examination percentage needed to pass? (Variant 4)",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_033",
+    "question": "What is the overall aggregate percentage required to pass a theory course? (Variant 4)",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_034",
+    "question": "How many days before the supplementary exam must a student register for reappear? (Variant 4)",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_035",
+    "question": "What is the reappear examination fee per course and maximum backlog clearance duration? (Variant 4)",
+    "category": "Examination",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_036",
+    "question": "What topics are covered in Unit 1 and Unit 2 of CSE-301 Operating Systems?",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_037",
+    "question": "Which CPU scheduling algorithms are taught in CSE-301?",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_038",
+    "question": "What deadlock and synchronization concepts are in CSE-301 Unit 3?",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_039",
+    "question": "What memory management and page replacement topics are in CSE-301 Unit 4?",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_040",
+    "question": "What does Unit 5 of CSE-301 Operating Systems cover?",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_041",
+    "question": "What topics are covered in Unit 1 and Unit 2 of CSE-301 Operating Systems? (Variant 2)",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_042",
+    "question": "Which CPU scheduling algorithms are taught in CSE-301? (Variant 2)",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_043",
+    "question": "What deadlock and synchronization concepts are in CSE-301 Unit 3? (Variant 2)",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_044",
+    "question": "What memory management and page replacement topics are in CSE-301 Unit 4? (Variant 2)",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_045",
+    "question": "What does Unit 5 of CSE-301 Operating Systems cover? (Variant 2)",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_046",
+    "question": "What topics are covered in Unit 1 and Unit 2 of CSE-301 Operating Systems? (Variant 3)",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_047",
+    "question": "Which CPU scheduling algorithms are taught in CSE-301? (Variant 3)",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_048",
+    "question": "What deadlock and synchronization concepts are in CSE-301 Unit 3? (Variant 3)",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_049",
+    "question": "What memory management and page replacement topics are in CSE-301 Unit 4? (Variant 3)",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_050",
+    "question": "What does Unit 5 of CSE-301 Operating Systems cover? (Variant 3)",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_051",
+    "question": "What topics are covered in Unit 1 and Unit 2 of CSE-301 Operating Systems? (Variant 4)",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_052",
+    "question": "Which CPU scheduling algorithms are taught in CSE-301? (Variant 4)",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_053",
+    "question": "What deadlock and synchronization concepts are in CSE-301 Unit 3? (Variant 4)",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_054",
+    "question": "What memory management and page replacement topics are in CSE-301 Unit 4? (Variant 4)",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_055",
+    "question": "What does Unit 5 of CSE-301 Operating Systems cover? (Variant 4)",
+    "category": "Syllabus",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_056",
+    "question": "How many credits and L-T-P hours does CSE-301 Operating Systems carry?",
+    "category": "Course structure",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_057",
+    "question": "What is the prerequisite course for CSE-301 Operating Systems?",
+    "category": "Course structure",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_058",
+    "question": "What is the prerequisite and credit value for CSE-302 Database Management Systems?",
+    "category": "Course structure",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_059",
+    "question": "What are the credits and prerequisite for CSE-310 Machine Learning Fundamentals?",
+    "category": "Course structure",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_060",
+    "question": "Does CSE-305 Computer Networks have any prerequisite?",
+    "category": "Course structure",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_061",
+    "question": "How many credits and L-T-P hours does CSE-301 Operating Systems carry? (Variant 2)",
+    "category": "Course structure",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_062",
+    "question": "What is the prerequisite course for CSE-301 Operating Systems? (Variant 2)",
+    "category": "Course structure",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_063",
+    "question": "What is the prerequisite and credit value for CSE-302 Database Management Systems? (Variant 2)",
+    "category": "Course structure",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_064",
+    "question": "What are the credits and prerequisite for CSE-310 Machine Learning Fundamentals? (Variant 2)",
+    "category": "Course structure",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_065",
+    "question": "Does CSE-305 Computer Networks have any prerequisite? (Variant 2)",
+    "category": "Course structure",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_066",
+    "question": "How many credits and L-T-P hours does CSE-301 Operating Systems carry? (Variant 3)",
+    "category": "Course structure",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_067",
+    "question": "What is the prerequisite course for CSE-301 Operating Systems? (Variant 3)",
+    "category": "Course structure",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_068",
+    "question": "What is the prerequisite and credit value for CSE-302 Database Management Systems? (Variant 3)",
+    "category": "Course structure",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_069",
+    "question": "What are the credits and prerequisite for CSE-310 Machine Learning Fundamentals? (Variant 3)",
+    "category": "Course structure",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_070",
+    "question": "Does CSE-305 Computer Networks have any prerequisite? (Variant 3)",
+    "category": "Course structure",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_syl_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_071",
+    "question": "How many semesters and academic years is the B.Tech CSE programme?",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_072",
+    "question": "How many minimum credits are required to graduate in B.Tech CSE?",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_073",
+    "question": "What is the promotion rule from Semester II to Semester III?",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_074",
+    "question": "Which course categories count toward the 160 B.Tech CSE credits?",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_075",
+    "question": "When do Autumn semester classes and Mid-Term exams take place in 2026-27?",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_076",
+    "question": "How many semesters and academic years is the B.Tech CSE programme? (Variant 2)",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_077",
+    "question": "How many minimum credits are required to graduate in B.Tech CSE? (Variant 2)",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_078",
+    "question": "What is the promotion rule from Semester II to Semester III? (Variant 2)",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_079",
+    "question": "Which course categories count toward the 160 B.Tech CSE credits? (Variant 2)",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_080",
+    "question": "When do Autumn semester classes and Mid-Term exams take place in 2026-27? (Variant 2)",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_081",
+    "question": "How many semesters and academic years is the B.Tech CSE programme? (Variant 3)",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_082",
+    "question": "How many minimum credits are required to graduate in B.Tech CSE? (Variant 3)",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_083",
+    "question": "What is the promotion rule from Semester II to Semester III? (Variant 3)",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_084",
+    "question": "Which course categories count toward the 160 B.Tech CSE credits? (Variant 3)",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_085",
+    "question": "When do Autumn semester classes and Mid-Term exams take place in 2026-27? (Variant 3)",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_086",
+    "question": "How many semesters and academic years is the B.Tech CSE programme? (Variant 4)",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_087",
+    "question": "How many minimum credits are required to graduate in B.Tech CSE? (Variant 4)",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_088",
+    "question": "What is the promotion rule from Semester II to Semester III? (Variant 4)",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_089",
+    "question": "Which course categories count toward the 160 B.Tech CSE credits? (Variant 4)",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_090",
+    "question": "When do Autumn semester classes and Mid-Term exams take place in 2026-27? (Variant 4)",
+    "category": "Academic regulations",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_reg_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_091",
+    "question": "What grade points correspond to O, A+, A, and B+ on the 10-point scale?",
+    "category": "Credit and grading",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_092",
+    "question": "What letter grade and grade point represent Fail?",
+    "category": "Credit and grading",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_093",
+    "question": "Is the grading system relative or absolute for 2026-27?",
+    "category": "Credit and grading",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_094",
+    "question": "What grade point corresponds to P grade?",
+    "category": "Credit and grading",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_095",
+    "question": "What are the total credits required for B.Tech CSE 2026-27?",
+    "category": "Credit and grading",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_096",
+    "question": "What grade points correspond to O, A+, A, and B+ on the 10-point scale? (Variant 2)",
+    "category": "Credit and grading",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_097",
+    "question": "What letter grade and grade point represent Fail? (Variant 2)",
+    "category": "Credit and grading",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_098",
+    "question": "Is the grading system relative or absolute for 2026-27? (Variant 2)",
+    "category": "Credit and grading",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_099",
+    "question": "What grade point corresponds to P grade? (Variant 2)",
+    "category": "Credit and grading",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_100",
+    "question": "What are the total credits required for B.Tech CSE 2026-27? (Variant 2)",
+    "category": "Credit and grading",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_101",
+    "question": "What grade points correspond to O, A+, A, and B+ on the 10-point scale? (Variant 3)",
+    "category": "Credit and grading",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_102",
+    "question": "What letter grade and grade point represent Fail? (Variant 3)",
+    "category": "Credit and grading",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_103",
+    "question": "Is the grading system relative or absolute for 2026-27? (Variant 3)",
+    "category": "Credit and grading",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_104",
+    "question": "What grade point corresponds to P grade? (Variant 3)",
+    "category": "Credit and grading",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_105",
+    "question": "What are the total credits required for B.Tech CSE 2026-27? (Variant 3)",
+    "category": "Credit and grading",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": "doc_exam_2026",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_106",
+    "question": "What is the minimum attendance requirement?",
+    "category": "Ambiguous queries",
+    "programme": "B.Tech CSE",
+    "academic_year": null,
+    "supporting_document_id": null,
+    "expected_status": "clarification_required"
+  },
+  {
+    "id": "q_107",
+    "question": "How many credits do I need to graduate?",
+    "category": "Ambiguous queries",
+    "programme": "B.Tech CSE",
+    "academic_year": null,
+    "supporting_document_id": null,
+    "expected_status": "clarification_required"
+  },
+  {
+    "id": "q_108",
+    "question": "What is the medical condonation limit?",
+    "category": "Ambiguous queries",
+    "programme": "B.Tech CSE",
+    "academic_year": null,
+    "supporting_document_id": null,
+    "expected_status": "clarification_required"
+  },
+  {
+    "id": "q_109",
+    "question": "What are the passing rules for my course?",
+    "category": "Ambiguous queries",
+    "programme": "B.Tech CSE",
+    "academic_year": null,
+    "supporting_document_id": null,
+    "expected_status": "clarification_required"
+  },
+  {
+    "id": "q_110",
+    "question": "When do end-term exams start?",
+    "category": "Ambiguous queries",
+    "programme": "B.Tech CSE",
+    "academic_year": null,
+    "supporting_document_id": null,
+    "expected_status": "clarification_required"
+  },
+  {
+    "id": "q_111",
+    "question": "What is the minimum attendance requirement? (Variant 2)",
+    "category": "Ambiguous queries",
+    "programme": "B.Tech CSE",
+    "academic_year": null,
+    "supporting_document_id": null,
+    "expected_status": "clarification_required"
+  },
+  {
+    "id": "q_112",
+    "question": "How many credits do I need to graduate? (Variant 2)",
+    "category": "Ambiguous queries",
+    "programme": "B.Tech CSE",
+    "academic_year": null,
+    "supporting_document_id": null,
+    "expected_status": "clarification_required"
+  },
+  {
+    "id": "q_113",
+    "question": "What is the medical condonation limit? (Variant 2)",
+    "category": "Ambiguous queries",
+    "programme": "B.Tech CSE",
+    "academic_year": null,
+    "supporting_document_id": null,
+    "expected_status": "clarification_required"
+  },
+  {
+    "id": "q_114",
+    "question": "What are the passing rules for my course? (Variant 2)",
+    "category": "Ambiguous queries",
+    "programme": "B.Tech CSE",
+    "academic_year": null,
+    "supporting_document_id": null,
+    "expected_status": "clarification_required"
+  },
+  {
+    "id": "q_115",
+    "question": "When do end-term exams start? (Variant 2)",
+    "category": "Ambiguous queries",
+    "programme": "B.Tech CSE",
+    "academic_year": null,
+    "supporting_document_id": null,
+    "expected_status": "clarification_required"
+  },
+  {
+    "id": "q_116",
+    "question": "What is the minimum attendance requirement? (Variant 3)",
+    "category": "Ambiguous queries",
+    "programme": "B.Tech CSE",
+    "academic_year": null,
+    "supporting_document_id": null,
+    "expected_status": "clarification_required"
+  },
+  {
+    "id": "q_117",
+    "question": "How many credits do I need to graduate? (Variant 3)",
+    "category": "Ambiguous queries",
+    "programme": "B.Tech CSE",
+    "academic_year": null,
+    "supporting_document_id": null,
+    "expected_status": "clarification_required"
+  },
+  {
+    "id": "q_118",
+    "question": "What is the medical condonation limit? (Variant 3)",
+    "category": "Ambiguous queries",
+    "programme": "B.Tech CSE",
+    "academic_year": null,
+    "supporting_document_id": null,
+    "expected_status": "clarification_required"
+  },
+  {
+    "id": "q_119",
+    "question": "What are the passing rules for my course? (Variant 3)",
+    "category": "Ambiguous queries",
+    "programme": "B.Tech CSE",
+    "academic_year": null,
+    "supporting_document_id": null,
+    "expected_status": "clarification_required"
+  },
+  {
+    "id": "q_120",
+    "question": "When do end-term exams start? (Variant 3)",
+    "category": "Ambiguous queries",
+    "programme": "B.Tech CSE",
+    "academic_year": null,
+    "supporting_document_id": null,
+    "expected_status": "clarification_required"
+  },
+  {
+    "id": "q_121",
+    "question": "What is the hostel Wi-Fi password and curfew fine for Block C?",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_122",
+    "question": "What is the syllabus for Quantum Astrophysics course XYZ-999?",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_123",
+    "question": "How much is the campus swimming pool membership fee?",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_124",
+    "question": "What is the bus route timing from Jalandhar bus stand?",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_125",
+    "question": "Who is the external examiner for CSE-301 next semester?",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_126",
+    "question": "What is the hostel Wi-Fi password and curfew fine for Block C? (Variant 2)",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_127",
+    "question": "What is the syllabus for Quantum Astrophysics course XYZ-999? (Variant 2)",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_128",
+    "question": "How much is the campus swimming pool membership fee? (Variant 2)",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_129",
+    "question": "What is the bus route timing from Jalandhar bus stand? (Variant 2)",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_130",
+    "question": "Who is the external examiner for CSE-301 next semester? (Variant 2)",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_131",
+    "question": "What is the hostel Wi-Fi password and curfew fine for Block C? (Variant 3)",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_132",
+    "question": "What is the syllabus for Quantum Astrophysics course XYZ-999? (Variant 3)",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_133",
+    "question": "How much is the campus swimming pool membership fee? (Variant 3)",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_134",
+    "question": "What is the bus route timing from Jalandhar bus stand? (Variant 3)",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_135",
+    "question": "Who is the external examiner for CSE-301 next semester? (Variant 3)",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_136",
+    "question": "What is the hostel Wi-Fi password and curfew fine for Block C? (Variant 4)",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_137",
+    "question": "What is the syllabus for Quantum Astrophysics course XYZ-999? (Variant 4)",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_138",
+    "question": "How much is the campus swimming pool membership fee? (Variant 4)",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_139",
+    "question": "What is the bus route timing from Jalandhar bus stand? (Variant 4)",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_140",
+    "question": "Who is the external examiner for CSE-301 next semester? (Variant 4)",
+    "category": "Unanswerable queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2026-27",
+    "supporting_document_id": null,
+    "expected_status": "refused"
+  },
+  {
+    "id": "q_141",
+    "question": "What was the medical condonation limit and attendance floor for 2024-25?",
+    "category": "Version-conflict queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2024-25",
+    "supporting_document_id": "doc_reg_2024",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_142",
+    "question": "How many total degree credits were required for the 2024-25 B.Tech CSE cohort?",
+    "category": "Version-conflict queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2024-25",
+    "supporting_document_id": "doc_reg_2024",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_143",
+    "question": "What minimum attendance applied to the 2024-25 cohort?",
+    "category": "Version-conflict queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2024-25",
+    "supporting_document_id": "doc_reg_2024",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_144",
+    "question": "What were the 2024-25 cohort graduation credit rules?",
+    "category": "Version-conflict queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2024-25",
+    "supporting_document_id": "doc_reg_2024",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_145",
+    "question": "Compare 2024-25 condonation floor in historical regulations.",
+    "category": "Version-conflict queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2024-25",
+    "supporting_document_id": "doc_reg_2024",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_146",
+    "question": "What was the medical condonation limit and attendance floor for 2024-25? (Variant 2)",
+    "category": "Version-conflict queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2024-25",
+    "supporting_document_id": "doc_reg_2024",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_147",
+    "question": "How many total degree credits were required for the 2024-25 B.Tech CSE cohort? (Variant 2)",
+    "category": "Version-conflict queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2024-25",
+    "supporting_document_id": "doc_reg_2024",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_148",
+    "question": "What minimum attendance applied to the 2024-25 cohort? (Variant 2)",
+    "category": "Version-conflict queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2024-25",
+    "supporting_document_id": "doc_reg_2024",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_149",
+    "question": "What were the 2024-25 cohort graduation credit rules? (Variant 2)",
+    "category": "Version-conflict queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2024-25",
+    "supporting_document_id": "doc_reg_2024",
+    "expected_status": "answered"
+  },
+  {
+    "id": "q_150",
+    "question": "Compare 2024-25 condonation floor in historical regulations. (Variant 2)",
+    "category": "Version-conflict queries",
+    "programme": "B.Tech CSE",
+    "academic_year": "2024-25",
+    "supporting_document_id": "doc_reg_2024",
+    "expected_status": "answered"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "evaluation_id": "experiment_003_R5_hybrid_rerank",
+  "chunk_strategy": "section_aware",
+  "chunk_size": 512,
+  "chunk_overlap": 64,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "retrieval_config": "R5",
+  "top_k": 5,
+  "timestamp": "2026-11-27T15:30:44.640234+00:00"
+}

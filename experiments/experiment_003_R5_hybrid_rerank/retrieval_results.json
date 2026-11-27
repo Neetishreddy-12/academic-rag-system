@@ -1,0 +1,1937 @@
+[
+  {
+    "question_id": "q_001",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_cal_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_002",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_syl_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_003",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_004",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_005",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_006",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_007",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_008",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_009",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_010",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_011",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_cal_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_012",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_013",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_014",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_015",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_016",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_017",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_018",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_019",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_020",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_021",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 0.5,
+    "ndcg_at_5": 0.6309297535714575
+  },
+  {
+    "question_id": "q_022",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_023",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_024",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_025",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_026",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_027",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_cal_2026",
+      "doc_exam_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_028",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_029",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_030",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_031",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_032",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_cal_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_033",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_exam_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_034",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_035",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_036",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_037",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_038",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_syl_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_039",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_040",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_041",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_042",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_043",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_044",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_045",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_046",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_047",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_048",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_syl_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_049",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_050",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_051",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_exam_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_052",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_053",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_054",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_055",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_056",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_057",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_058",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_059",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_060",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_061",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_062",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_063",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_064",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_syl_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_065",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_066",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_syl_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_067",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_068",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_069",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_syl_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_070",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_syl_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_071",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_syl_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_072",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_073",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_cal_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_074",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_075",
+    "retrieved_docs": [
+      "doc_cal_2026",
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 0.25,
+    "ndcg_at_5": 0.5
+  },
+  {
+    "question_id": "q_076",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_077",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_syl_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_078",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_cal_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.2,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_079",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_080",
+    "retrieved_docs": [
+      "doc_cal_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 0.3333333333333333,
+    "ndcg_at_5": 0.5
+  },
+  {
+    "question_id": "q_081",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_082",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 0.5,
+    "ndcg_at_5": 0.6309297535714575
+  },
+  {
+    "question_id": "q_083",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_cal_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_084",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 0.5,
+    "ndcg_at_5": 0.6309297535714575
+  },
+  {
+    "question_id": "q_085",
+    "retrieved_docs": [
+      "doc_cal_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 0.3333333333333333,
+    "ndcg_at_5": 0.5
+  },
+  {
+    "question_id": "q_086",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_087",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.8,
+    "recall_at_5": 1.0,
+    "mrr": 0.5,
+    "ndcg_at_5": 0.6309297535714575
+  },
+  {
+    "question_id": "q_088",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_cal_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_089",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 0.5,
+    "ndcg_at_5": 0.6309297535714575
+  },
+  {
+    "question_id": "q_090",
+    "retrieved_docs": [
+      "doc_cal_2026",
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_reg_2026"
+    ],
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "mrr": 0.0,
+    "ndcg_at_5": 0.0
+  },
+  {
+    "question_id": "q_091",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_092",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_093",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_cal_2026",
+      "doc_exam_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_094",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_syl_2026",
+      "doc_cal_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_095",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "mrr": 0.0,
+    "ndcg_at_5": 0.0
+  },
+  {
+    "question_id": "q_096",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_097",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_098",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_exam_2026",
+      "doc_syl_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_099",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_100",
+    "retrieved_docs": [
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_syl_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "mrr": 0.0,
+    "ndcg_at_5": 0.0
+  },
+  {
+    "question_id": "q_101",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_102",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_exam_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_103",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_cal_2026",
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_reg_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.6,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_104",
+    "retrieved_docs": [
+      "doc_exam_2026",
+      "doc_exam_2026",
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_cal_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_105",
+    "retrieved_docs": [
+      "doc_syl_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_reg_2026",
+      "doc_cal_2026"
+    ],
+    "expected_docs": [
+      "doc_exam_2026"
+    ],
+    "precision_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "mrr": 0.0,
+    "ndcg_at_5": 0.0
+  },
+  {
+    "question_id": "q_141",
+    "retrieved_docs": [
+      "doc_reg_2024",
+      "doc_reg_2024",
+      "doc_reg_2024"
+    ],
+    "expected_docs": [
+      "doc_reg_2024"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_142",
+    "retrieved_docs": [
+      "doc_reg_2024",
+      "doc_reg_2024",
+      "doc_reg_2024"
+    ],
+    "expected_docs": [
+      "doc_reg_2024"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_143",
+    "retrieved_docs": [
+      "doc_reg_2024",
+      "doc_reg_2024",
+      "doc_reg_2024"
+    ],
+    "expected_docs": [
+      "doc_reg_2024"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_144",
+    "retrieved_docs": [
+      "doc_reg_2024",
+      "doc_reg_2024",
+      "doc_reg_2024"
+    ],
+    "expected_docs": [
+      "doc_reg_2024"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_145",
+    "retrieved_docs": [
+      "doc_reg_2024",
+      "doc_reg_2024",
+      "doc_reg_2024"
+    ],
+    "expected_docs": [
+      "doc_reg_2024"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_146",
+    "retrieved_docs": [
+      "doc_reg_2024",
+      "doc_reg_2024",
+      "doc_reg_2024"
+    ],
+    "expected_docs": [
+      "doc_reg_2024"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_147",
+    "retrieved_docs": [
+      "doc_reg_2024",
+      "doc_reg_2024",
+      "doc_reg_2024"
+    ],
+    "expected_docs": [
+      "doc_reg_2024"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_148",
+    "retrieved_docs": [
+      "doc_reg_2024",
+      "doc_reg_2024",
+      "doc_reg_2024"
+    ],
+    "expected_docs": [
+      "doc_reg_2024"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_149",
+    "retrieved_docs": [
+      "doc_reg_2024",
+      "doc_reg_2024",
+      "doc_reg_2024"
+    ],
+    "expected_docs": [
+      "doc_reg_2024"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  },
+  {
+    "question_id": "q_150",
+    "retrieved_docs": [
+      "doc_reg_2024",
+      "doc_reg_2024",
+      "doc_reg_2024"
+    ],
+    "expected_docs": [
+      "doc_reg_2024"
+    ],
+    "precision_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0
+  }
+]

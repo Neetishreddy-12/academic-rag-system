@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv311/
+.pytest_cache/
+.env
+backend/.env
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.vercel/
+
+# Local runtime databases & artifacts
+*.db
+*.sqlite
+*.sqlite3
+data/chroma_db/
+documents/raw/*.pdf
+documents/raw/*.txt
+documents/approved/*.pdf
+documents/approved/*.txt
+documents/processed/*.json
+!documents/raw/.gitkeep
+!documents/approved/.gitkeep
+!documents/processed/.gitkeep
+!evaluation/results/.gitkeep

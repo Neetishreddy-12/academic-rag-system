@@ -1,0 +1,15 @@
+{
+  "precision_at_5": 0.5574,
+  "recall_at_5": 0.9913,
+  "mrr": 0.8607,
+  "ndcg_at_5": 0.9008,
+  "total_questions": 150,
+  "answerable_count": 115,
+  "unanswerable_count": 35,
+  "citation_coverage": 1.0,
+  "faithfulness": 0.7114,
+  "refusal_accuracy": 0.8857,
+  "false_acceptance_rate": 0.1143,
+  "wrong_version_answers": 12,
+  "p95_latency_ms": 23.0
+}
