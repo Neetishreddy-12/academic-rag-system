@@ -12,7 +12,7 @@ from app.config import settings
 from app.database.db import get_db, init_db, session_scope
 from app.database.models import ChunkRecord, DocumentRecord
 from app.database.supabase_client import supabase_adapter
-from app.ingestion.seed_corpus import seed_official_corpus_if_empty
+from app.ingestion.seed_corpus import seed_evaluation_runs_if_empty, seed_official_corpus_if_empty
 
 
 @asynccontextmanager
@@ -21,6 +21,7 @@ async def lifespan(app: FastAPI):
     init_db()
     with session_scope() as db:
         seed_official_corpus_if_empty(db)
+        seed_evaluation_runs_if_empty(db)
     yield
 
 

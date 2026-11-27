@@ -79,8 +79,12 @@ class Settings(BaseSettings):
     def ensure_dirs(self) -> None:
         for sub in ("raw", "approved", "processed"):
             (self.documents_dir / sub).mkdir(parents=True, exist_ok=True)
-        (self.evaluation_dir / "results").mkdir(parents=True, exist_ok=True)
-        self.experiments_dir.mkdir(parents=True, exist_ok=True)
+        for writable_dir in (self.evaluation_dir / "results", self.experiments_dir):
+            try:
+                writable_dir.mkdir(parents=True, exist_ok=True)
+            except OSError:
+                # Read-only deployment filesystems (e.g. Vercel /var/task) still read committed files
+                pass
 
 
 settings = Settings()

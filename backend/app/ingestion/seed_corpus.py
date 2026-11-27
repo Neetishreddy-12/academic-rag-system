@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import List, Tuple
@@ -9,7 +10,7 @@ from sqlalchemy.orm import Session
 
 from app.api.documents import run_document_ingestion
 from app.config import settings
-from app.database.models import DocumentRecord
+from app.database.models import DocumentRecord, EvaluationRunRecord
 from app.ingestion.document_validator import compute_file_hash
 from app.schemas.document import IngestionRequest
 
@@ -226,5 +227,31 @@ def seed_official_corpus_if_empty(db: Session) -> None:
                 chunk_overlap=settings.chunk_overlap,
                 embedding_model=settings.embedding_model,
             ),
+        )
+    db.commit()
+
+
+def seed_evaluation_runs_if_empty(db: Session) -> None:
+    """Load precomputed experiment artifacts into DB if evaluation_runs is empty."""
+    if db.query(EvaluationRunRecord).count() > 0 or not settings.experiments_dir.exists():
+        return
+    for exp_dir in sorted(settings.experiments_dir.glob("experiment_*")):
+        cfg_path = exp_dir / "config.json"
+        metrics_path = exp_dir / "metrics.json"
+        if not (cfg_path.exists() and metrics_path.exists()):
+            continue
+        cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+        metrics = json.loads(metrics_path.read_text(encoding="utf-8"))
+        eval_id = cfg.get("evaluation_id") or exp_dir.name
+        if db.get(EvaluationRunRecord, eval_id):
+            continue
+        db.add(
+            EvaluationRunRecord(
+                evaluation_id=eval_id,
+                config_json=cfg,
+                metrics_json=metrics,
+                retrieval_results_json=[],
+                dataset_version="v1.0",
+            )
         )
     db.commit()

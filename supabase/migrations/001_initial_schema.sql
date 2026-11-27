@@ -3,10 +3,10 @@
 -- Covers SRS v1.0 Section 7 & Agent Context Document Section 16
 -- ============================================================================
 
--- Extensions
-CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
-CREATE EXTENSION IF NOT EXISTS "pgcrypto";
-CREATE EXTENSION IF NOT EXISTS "vector";
+-- Extensions (installed in extensions schema per Supabase security best practices)
+CREATE EXTENSION IF NOT EXISTS "uuid-ossp" WITH SCHEMA extensions;
+CREATE EXTENSION IF NOT EXISTS "pgcrypto" WITH SCHEMA extensions;
+CREATE EXTENSION IF NOT EXISTS "vector" WITH SCHEMA extensions;
 
 -- ----------------------------------------------------------------------------
 -- 1. User Profiles (Student vs Administrator RBAC synced with Supabase Auth)
@@ -79,7 +79,7 @@ CREATE TABLE IF NOT EXISTS public.chunks (
     token_count INTEGER NOT NULL DEFAULT 0,
     chunk_strategy TEXT NOT NULL DEFAULT 'section_aware',
     embedding_model TEXT NOT NULL DEFAULT 'all-MiniLM-L6-v2',
-    embedding vector(384),
+    embedding extensions.vector(384),
     fts tsvector GENERATED ALWAYS AS (to_tsvector('english', coalesce(section, '') || ' ' || content)) STORED,
     metadata JSONB NOT NULL DEFAULT '{}'::jsonb,
     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
@@ -87,7 +87,7 @@ CREATE TABLE IF NOT EXISTS public.chunks (
 
 CREATE INDEX IF NOT EXISTS idx_chunks_document ON public.chunks (document_id);
 CREATE INDEX IF NOT EXISTS idx_chunks_fts ON public.chunks USING GIN (fts);
-CREATE INDEX IF NOT EXISTS idx_chunks_embedding ON public.chunks USING ivfflat (embedding vector_cosine_ops) WITH (lists = 50);
+CREATE INDEX IF NOT EXISTS idx_chunks_embedding ON public.chunks USING ivfflat (embedding extensions.vector_cosine_ops) WITH (lists = 50);
 
 -- ----------------------------------------------------------------------------
 -- 4. Queries, Retrieval Results, Answers, Citations & Feedback
@@ -113,6 +113,8 @@ CREATE TABLE IF NOT EXISTS public.retrieval_results (
     rank INTEGER NOT NULL
 );
 
+CREATE INDEX IF NOT EXISTS idx_retrieval_query ON public.retrieval_results (query_id);
+
 CREATE TABLE IF NOT EXISTS public.answers (
     answer_id TEXT PRIMARY KEY,
     query_id TEXT NOT NULL REFERENCES public.queries(query_id) ON DELETE CASCADE,
@@ -126,6 +128,8 @@ CREATE TABLE IF NOT EXISTS public.answers (
     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 
+CREATE INDEX IF NOT EXISTS idx_answers_query ON public.answers (query_id);
+
 CREATE TABLE IF NOT EXISTS public.citations (
     citation_id TEXT PRIMARY KEY,
     answer_id TEXT NOT NULL REFERENCES public.answers(answer_id) ON DELETE CASCADE,
@@ -136,6 +140,8 @@ CREATE TABLE IF NOT EXISTS public.citations (
     excerpt TEXT,
     validation_status TEXT NOT NULL DEFAULT 'valid' CHECK (validation_status IN ('valid', 'invalid', 'unverified'))
 );
+
+CREATE INDEX IF NOT EXISTS idx_citations_answer ON public.citations (answer_id);
 
 CREATE TABLE IF NOT EXISTS public.feedback (
     feedback_id TEXT PRIMARY KEY,
@@ -172,7 +178,7 @@ CREATE TABLE IF NOT EXISTS public.evaluation_runs (
 -- ----------------------------------------------------------------------------
 CREATE OR REPLACE FUNCTION public.hybrid_search_chunks(
     query_text TEXT,
-    query_embedding vector(384),
+    query_embedding extensions.vector(384),
     filter_programme TEXT DEFAULT NULL,
     filter_academic_year TEXT DEFAULT NULL,
     filter_category TEXT DEFAULT NULL,
@@ -199,7 +205,9 @@ RETURNS TABLE (
     bm25_score DOUBLE PRECISION,
     rrf_score DOUBLE PRECISION
 )
-LANGUAGE sql STABLE AS $$
+LANGUAGE sql STABLE
+SET search_path = public, extensions
+AS $$
 WITH approved_chunks AS (
     SELECT
         c.chunk_id,
@@ -288,19 +296,42 @@ ALTER TABLE public.profiles ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.documents ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.chunks ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.queries ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.retrieval_results ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.answers ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.citations ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.feedback ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.audit_logs ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.evaluation_runs ENABLE ROW LEVEL SECURITY;
 
--- Students & public can only view Approved documents and their chunks
+-- Profiles: users read own profile; admins manage profiles
+CREATE POLICY "Users read own profile"
+    ON public.profiles FOR SELECT
+    TO authenticated
+    USING ((select auth.uid()) = id);
+
+-- Documents & Chunks: students & public read ONLY Approved documents
 CREATE POLICY "Read approved documents"
     ON public.documents FOR SELECT
     USING (
         approval_status = 'Approved'
-        OR EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = auth.uid() AND p.role = 'admin')
+        OR EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = (select auth.uid()) AND p.role = 'admin')
     );
+
+CREATE POLICY "Admin insert documents"
+    ON public.documents FOR INSERT
+    TO authenticated
+    WITH CHECK (EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = (select auth.uid()) AND p.role = 'admin'));
+
+CREATE POLICY "Admin update documents"
+    ON public.documents FOR UPDATE
+    TO authenticated
+    USING (EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = (select auth.uid()) AND p.role = 'admin'))
+    WITH CHECK (EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = (select auth.uid()) AND p.role = 'admin'));
+
+CREATE POLICY "Admin delete documents"
+    ON public.documents FOR DELETE
+    TO authenticated
+    USING (EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = (select auth.uid()) AND p.role = 'admin'));
 
 CREATE POLICY "Read approved chunks"
     ON public.chunks FOR SELECT
@@ -308,26 +339,72 @@ CREATE POLICY "Read approved chunks"
         EXISTS (
             SELECT 1 FROM public.documents d
             WHERE d.document_id = chunks.document_id
-              AND (d.approval_status = 'Approved' OR EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = auth.uid() AND p.role = 'admin'))
+              AND (d.approval_status = 'Approved' OR EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = (select auth.uid()) AND p.role = 'admin'))
         )
     );
 
--- Admin write policies
-CREATE POLICY "Admin manage documents"
-    ON public.documents FOR ALL
-    USING (EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = auth.uid() AND p.role = 'admin'));
-
 CREATE POLICY "Admin manage chunks"
     ON public.chunks FOR ALL
-    USING (EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = auth.uid() AND p.role = 'admin'));
+    TO authenticated
+    USING (EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = (select auth.uid()) AND p.role = 'admin'))
+    WITH CHECK (EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = (select auth.uid()) AND p.role = 'admin'));
 
+-- Queries, Retrieval Results, Answers, Citations: user owns own queries or admin reads all
+CREATE POLICY "Users read own queries"
+    ON public.queries FOR SELECT
+    TO authenticated
+    USING (
+        user_id = (select auth.uid())
+        OR EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = (select auth.uid()) AND p.role = 'admin')
+    );
+
+CREATE POLICY "Users read own retrieval results"
+    ON public.retrieval_results FOR SELECT
+    TO authenticated
+    USING (
+        EXISTS (SELECT 1 FROM public.queries q WHERE q.query_id = retrieval_results.query_id AND q.user_id = (select auth.uid()))
+        OR EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = (select auth.uid()) AND p.role = 'admin')
+    );
+
+CREATE POLICY "Users read own answers"
+    ON public.answers FOR SELECT
+    TO authenticated
+    USING (
+        EXISTS (SELECT 1 FROM public.queries q WHERE q.query_id = answers.query_id AND q.user_id = (select auth.uid()))
+        OR EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = (select auth.uid()) AND p.role = 'admin')
+    );
+
+CREATE POLICY "Users read own citations"
+    ON public.citations FOR SELECT
+    TO authenticated
+    USING (
+        EXISTS (
+            SELECT 1 FROM public.answers a
+            JOIN public.queries q ON q.query_id = a.query_id
+            WHERE a.answer_id = citations.answer_id AND q.user_id = (select auth.uid())
+        )
+        OR EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = (select auth.uid()) AND p.role = 'admin')
+    );
+
+-- Feedback: bounded insert & admin read
+CREATE POLICY "Submit feedback for valid answers"
+    ON public.feedback FOR INSERT
+    WITH CHECK (answer_id IS NOT NULL AND rating IN ('helpful', 'not_helpful'));
+
+CREATE POLICY "Admin read feedback"
+    ON public.feedback FOR SELECT
+    TO authenticated
+    USING (EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = (select auth.uid()) AND p.role = 'admin'));
+
+-- Audit Logs & Evaluation Runs
 CREATE POLICY "Admin read audit logs"
     ON public.audit_logs FOR SELECT
-    USING (EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = auth.uid() AND p.role = 'admin'));
+    TO authenticated
+    USING (EXISTS (SELECT 1 FROM public.profiles p WHERE p.id = (select auth.uid()) AND p.role = 'admin'));
 
-CREATE POLICY "Anyone can submit feedback"
-    ON public.feedback FOR INSERT
-    WITH CHECK (TRUE);
+CREATE POLICY "Public read evaluation runs"
+    ON public.evaluation_runs FOR SELECT
+    USING (evaluation_id IS NOT NULL);
 
 -- ----------------------------------------------------------------------------
 -- 8. Supabase Storage Bucket for Official PDFs

@@ -13,6 +13,7 @@ if str(BACKEND_DIR) not in sys.path:
 
 # Use /tmp for ephemeral filesystem writes on Vercel serverless
 os.environ.setdefault("ACADEMIC_RAG_OFFLINE_EMBEDDINGS", "true")
+os.environ.setdefault("DOCUMENTS_DIR", "/tmp/academic_rag/documents")
 if not os.environ.get("DATABASE_URL"):
     os.environ["DATABASE_URL"] = "sqlite:////tmp/academic_rag.db"
 
